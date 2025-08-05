@@ -11,7 +11,7 @@ const app = express();
 app.use(cors({
     origin: [
     "https://payment-reminder-frontend.onrender.com", // deployed frontend
-    "http://localhost:5173"                           // local frontend
+    "http://localhost:5000"                           // local frontend
   ],
 }
 
